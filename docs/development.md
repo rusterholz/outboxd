@@ -45,5 +45,5 @@ GitHub Actions (`.github/workflows/ci.yml`): a lint job (RuboCop) plus a test ma
 
 1. Bump `lib/outboxd/version.rb` and update `CHANGELOG.md`.
 2. Run `bundle exec rake gemfile:platforms`, full RuboCop, and the full Appraisal suite.
-3. Audit the gemspec's file list (`gem build outboxd.gemspec` and inspect).
-4. `gem push` the built gem; tag the release (`git tag vX.Y.Z && git push --tags`).
+3. Build with `bundle exec rake build` (outputs to `pkg/`, which is gitignored — do not use raw `gem build`), and inspect the packaged file list.
+4. `gem push pkg/outboxd-X.Y.Z.gem`; tag the release (`git tag vX.Y.Z && git push --tags`).
