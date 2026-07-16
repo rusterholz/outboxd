@@ -1,0 +1,16 @@
+/.bundle/
+!/.bundle/config
+/.yardoc
+/_yardoc/
+/coverage/
+/pkg/
+*.gem
+/spec/reports/
+/tmp/
+/log/
+
+# rspec failure tracking
+.rspec_status
+
+# docker volumes (data is stored in named volumes, not tracked in git)
+.docker/
